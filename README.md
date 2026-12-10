@@ -1,7 +1,7 @@
 Gestió i Planificació d'Equips Pokémon (JDBC)
 
 # Membres:
-C3ristina i Natalia
+Cristina i Natalia
 
 
 # Explicació de la proposta:
